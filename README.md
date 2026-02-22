@@ -1,0 +1,1 @@
+# crud-django-requests-client
